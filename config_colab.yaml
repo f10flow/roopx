@@ -1,0 +1,20 @@
+# Roop Unleashed – Colab Configuration
+# Optimized defaults for Google Colab T4/A100 GPU
+
+clear_output: true
+force_cpu: false
+launch_browser: false          # Colab opens via share link, not local browser
+max_threads: 3
+memory_limit: 0
+output_image_format: png
+output_template: '{file}_{time}'
+output_video_codec: libx264
+output_video_format: mp4
+output_show_video: true
+provider: cuda
+selected_theme: Default
+server_name: '0.0.0.0'        # Bind all interfaces for Gradio share tunnel
+server_port: 0
+server_share: true             # Always share publicly in Colab
+use_os_temp_folder: false
+video_quality: 14
